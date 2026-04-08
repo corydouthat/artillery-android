@@ -1,0 +1,900 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/data/data/com.termux/files/usr/bin/"
+      - "/bin/"
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+    found: "/data/data/com.termux/files/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/data/data/com.termux/files/usr/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:207 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The target system is: Android - 1 - aarch64
+      The host system is: Android - 36 - aarch64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/"
+    found: "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/"
+      ENV{PATH}:
+        - "/data/data/com.termux/files/usr/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/26"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+      CMAKE_FIND_ROOT_PATH: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/clang 
+      Build flags: -g;-DANDROID;-fdata-sections;-ffunction-sections;-funwind-tables;-fstack-protector-strong;-no-canonical-prefixes;-D_FORTIFY_SOURCE=2;-Wformat;-Werror=format-security
+      Id flags: -c;--target=aarch64-none-linux-android26 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
+      
+      The C compiler identification is Clang, found in:
+        /data/data/com.termux/files/home/artillery-game/android-build/app/.cxx/Debug/3k391q4w/arm64-v8a/CMakeFiles/4.3.1/CompilerIdC/CMakeCCompilerId.o
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld.lld"
+      - "ld"
+    candidate_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/"
+      - "/data/data/com.termux/files/usr/bin/"
+      - "/usr/lib/aarch64-linux-android/26/bin/"
+      - "/usr/lib/aarch64-linux-android/26/sbin/"
+      - "/usr/lib/aarch64-linux-android/26/"
+    found: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/ld.lld"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/"
+      ENV{PATH}:
+        - "/data/data/com.termux/files/usr/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/26"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+      CMAKE_FIND_ROOT_PATH: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-nm"
+      - "nm"
+    candidate_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/"
+      - "/data/data/com.termux/files/usr/bin/"
+      - "/usr/lib/aarch64-linux-android/26/bin/"
+      - "/usr/lib/aarch64-linux-android/26/sbin/"
+      - "/usr/lib/aarch64-linux-android/26/"
+    found: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-nm"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/"
+      ENV{PATH}:
+        - "/data/data/com.termux/files/usr/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/26"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+      CMAKE_FIND_ROOT_PATH: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-objdump"
+      - "objdump"
+    candidate_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/"
+      - "/data/data/com.termux/files/usr/bin/"
+      - "/usr/lib/aarch64-linux-android/26/bin/"
+      - "/usr/lib/aarch64-linux-android/26/sbin/"
+      - "/usr/lib/aarch64-linux-android/26/"
+    found: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-objdump"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/"
+      ENV{PATH}:
+        - "/data/data/com.termux/files/usr/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/26"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+      CMAKE_FIND_ROOT_PATH: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-objcopy"
+      - "objcopy"
+    candidate_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/"
+      - "/data/data/com.termux/files/usr/bin/"
+      - "/usr/lib/aarch64-linux-android/26/bin/"
+      - "/usr/lib/aarch64-linux-android/26/sbin/"
+      - "/usr/lib/aarch64-linux-android/26/"
+    found: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-objcopy"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/"
+      ENV{PATH}:
+        - "/data/data/com.termux/files/usr/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/26"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+      CMAKE_FIND_ROOT_PATH: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-readelf"
+      - "readelf"
+    candidate_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/"
+      - "/data/data/com.termux/files/usr/bin/"
+      - "/usr/lib/aarch64-linux-android/26/bin/"
+      - "/usr/lib/aarch64-linux-android/26/sbin/"
+      - "/usr/lib/aarch64-linux-android/26/"
+    found: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-readelf"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/"
+      ENV{PATH}:
+        - "/data/data/com.termux/files/usr/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/26"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+      CMAKE_FIND_ROOT_PATH: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-dlltool"
+      - "dlltool"
+    candidate_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/"
+      - "/data/data/com.termux/files/usr/bin/"
+      - "/usr/lib/aarch64-linux-android/26/bin/"
+      - "/usr/lib/aarch64-linux-android/26/sbin/"
+      - "/usr/lib/aarch64-linux-android/26/"
+    found: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-dlltool"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/"
+      ENV{PATH}:
+        - "/data/data/com.termux/files/usr/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/26"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+      CMAKE_FIND_ROOT_PATH: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-addr2line"
+      - "addr2line"
+    candidate_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/"
+      - "/data/data/com.termux/files/usr/bin/"
+      - "/usr/lib/aarch64-linux-android/26/bin/"
+      - "/usr/lib/aarch64-linux-android/26/sbin/"
+      - "/usr/lib/aarch64-linux-android/26/"
+    found: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-addr2line"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/"
+      ENV{PATH}:
+        - "/data/data/com.termux/files/usr/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/26"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+      CMAKE_FIND_ROOT_PATH: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/"
+      - "/data/data/com.termux/files/usr/bin/"
+      - "/usr/lib/aarch64-linux-android/26/bin/"
+      - "/usr/lib/aarch64-linux-android/26/sbin/"
+      - "/usr/lib/aarch64-linux-android/26/"
+    searched_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/tapi"
+      - "/data/data/com.termux/files/usr/bin/tapi"
+      - "/usr/lib/aarch64-linux-android/26/bin/tapi"
+      - "/usr/lib/aarch64-linux-android/26/sbin/tapi"
+      - "/usr/lib/aarch64-linux-android/26/tapi"
+    found: false
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/"
+      ENV{PATH}:
+        - "/data/data/com.termux/files/usr/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/26"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+      CMAKE_FIND_ROOT_PATH: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/Compiler/Clang-FindBinUtils.cmake:26 (find_program)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_AR"
+    description: "LLVM archiver"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-ar-21.1"
+      - "llvm-ar-21"
+      - "llvm-ar21"
+      - "llvm-ar"
+    candidate_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/"
+      - "/data/data/com.termux/files/usr/bin/"
+      - "/usr/lib/aarch64-linux-android/26/bin/"
+      - "/usr/lib/aarch64-linux-android/26/sbin/"
+      - "/usr/lib/aarch64-linux-android/26/"
+    searched_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ar-21.1"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-ar-21.1"
+      - "/data/data/com.termux/files/usr/bin/llvm-ar-21.1"
+      - "/usr/lib/aarch64-linux-android/26/bin/llvm-ar-21.1"
+      - "/usr/lib/aarch64-linux-android/26/sbin/llvm-ar-21.1"
+      - "/usr/lib/aarch64-linux-android/26/llvm-ar-21.1"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ar-21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-ar-21"
+      - "/data/data/com.termux/files/usr/bin/llvm-ar-21"
+      - "/usr/lib/aarch64-linux-android/26/bin/llvm-ar-21"
+      - "/usr/lib/aarch64-linux-android/26/sbin/llvm-ar-21"
+      - "/usr/lib/aarch64-linux-android/26/llvm-ar-21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ar21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-ar21"
+      - "/data/data/com.termux/files/usr/bin/llvm-ar21"
+      - "/usr/lib/aarch64-linux-android/26/bin/llvm-ar21"
+      - "/usr/lib/aarch64-linux-android/26/sbin/llvm-ar21"
+      - "/usr/lib/aarch64-linux-android/26/llvm-ar21"
+    found: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ar"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/"
+      ENV{PATH}:
+        - "/data/data/com.termux/files/usr/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/26"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+      CMAKE_FIND_ROOT_PATH: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/Compiler/Clang-FindBinUtils.cmake:38 (find_program)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_RANLIB"
+    description: "Generate index for LLVM archive"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-ranlib-21.1"
+      - "llvm-ranlib-21"
+      - "llvm-ranlib21"
+      - "llvm-ranlib"
+    candidate_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/"
+      - "/data/data/com.termux/files/usr/bin/"
+      - "/usr/lib/aarch64-linux-android/26/bin/"
+      - "/usr/lib/aarch64-linux-android/26/sbin/"
+      - "/usr/lib/aarch64-linux-android/26/"
+    searched_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ranlib-21.1"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-ranlib-21.1"
+      - "/data/data/com.termux/files/usr/bin/llvm-ranlib-21.1"
+      - "/usr/lib/aarch64-linux-android/26/bin/llvm-ranlib-21.1"
+      - "/usr/lib/aarch64-linux-android/26/sbin/llvm-ranlib-21.1"
+      - "/usr/lib/aarch64-linux-android/26/llvm-ranlib-21.1"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ranlib-21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-ranlib-21"
+      - "/data/data/com.termux/files/usr/bin/llvm-ranlib-21"
+      - "/usr/lib/aarch64-linux-android/26/bin/llvm-ranlib-21"
+      - "/usr/lib/aarch64-linux-android/26/sbin/llvm-ranlib-21"
+      - "/usr/lib/aarch64-linux-android/26/llvm-ranlib-21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ranlib21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-ranlib21"
+      - "/data/data/com.termux/files/usr/bin/llvm-ranlib21"
+      - "/usr/lib/aarch64-linux-android/26/bin/llvm-ranlib21"
+      - "/usr/lib/aarch64-linux-android/26/sbin/llvm-ranlib21"
+      - "/usr/lib/aarch64-linux-android/26/llvm-ranlib21"
+    found: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ranlib"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/"
+      ENV{PATH}:
+        - "/data/data/com.termux/files/usr/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/26"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+      CMAKE_FIND_ROOT_PATH: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/Compiler/Clang-FindBinUtils.cmake:50 (find_program)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_CLANG_SCAN_DEPS"
+    description: "`clang-scan-deps` dependency scanner"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "clang-scan-deps-21.1"
+      - "clang-scan-deps-21"
+      - "clang-scan-deps21"
+      - "clang-scan-deps"
+    candidate_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/"
+      - "/data/data/com.termux/files/usr/bin/"
+      - "/usr/lib/aarch64-linux-android/26/bin/"
+      - "/usr/lib/aarch64-linux-android/26/sbin/"
+      - "/usr/lib/aarch64-linux-android/26/"
+    searched_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/clang-scan-deps-21.1"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/clang-scan-deps-21.1"
+      - "/data/data/com.termux/files/usr/bin/clang-scan-deps-21.1"
+      - "/usr/lib/aarch64-linux-android/26/bin/clang-scan-deps-21.1"
+      - "/usr/lib/aarch64-linux-android/26/sbin/clang-scan-deps-21.1"
+      - "/usr/lib/aarch64-linux-android/26/clang-scan-deps-21.1"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/clang-scan-deps-21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/clang-scan-deps-21"
+      - "/data/data/com.termux/files/usr/bin/clang-scan-deps-21"
+      - "/usr/lib/aarch64-linux-android/26/bin/clang-scan-deps-21"
+      - "/usr/lib/aarch64-linux-android/26/sbin/clang-scan-deps-21"
+      - "/usr/lib/aarch64-linux-android/26/clang-scan-deps-21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/clang-scan-deps21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/clang-scan-deps21"
+      - "/data/data/com.termux/files/usr/bin/clang-scan-deps21"
+      - "/usr/lib/aarch64-linux-android/26/bin/clang-scan-deps21"
+      - "/usr/lib/aarch64-linux-android/26/sbin/clang-scan-deps21"
+      - "/usr/lib/aarch64-linux-android/26/clang-scan-deps21"
+    found: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/clang-scan-deps"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/"
+      ENV{PATH}:
+        - "/data/data/com.termux/files/usr/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/26"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+      CMAKE_FIND_ROOT_PATH: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/"
+    found: "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/"
+      ENV{PATH}:
+        - "/data/data/com.termux/files/usr/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/26"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+      CMAKE_FIND_ROOT_PATH: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/clang++ 
+      Build flags: -g;-DANDROID;-fdata-sections;-ffunction-sections;-funwind-tables;-fstack-protector-strong;-no-canonical-prefixes;-D_FORTIFY_SOURCE=2;-Wformat;-Werror=format-security
+      Id flags: -c;--target=aarch64-none-linux-android26 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.o"
+      
+      The CXX compiler identification is Clang, found in:
+        /data/data/com.termux/files/home/artillery-game/android-build/app/.cxx/Debug/3k391q4w/arm64-v8a/CMakeFiles/4.3.1/CompilerIdCXX/CMakeCXXCompilerId.o
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/Compiler/Clang-FindBinUtils.cmake:26 (find_program)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "LLVM archiver"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-ar-21.1"
+      - "llvm-ar-21"
+      - "llvm-ar21"
+      - "llvm-ar"
+    candidate_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/"
+      - "/data/data/com.termux/files/usr/bin/"
+      - "/usr/lib/aarch64-linux-android/26/bin/"
+      - "/usr/lib/aarch64-linux-android/26/sbin/"
+      - "/usr/lib/aarch64-linux-android/26/"
+    searched_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ar-21.1"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-ar-21.1"
+      - "/data/data/com.termux/files/usr/bin/llvm-ar-21.1"
+      - "/usr/lib/aarch64-linux-android/26/bin/llvm-ar-21.1"
+      - "/usr/lib/aarch64-linux-android/26/sbin/llvm-ar-21.1"
+      - "/usr/lib/aarch64-linux-android/26/llvm-ar-21.1"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ar-21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-ar-21"
+      - "/data/data/com.termux/files/usr/bin/llvm-ar-21"
+      - "/usr/lib/aarch64-linux-android/26/bin/llvm-ar-21"
+      - "/usr/lib/aarch64-linux-android/26/sbin/llvm-ar-21"
+      - "/usr/lib/aarch64-linux-android/26/llvm-ar-21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ar21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-ar21"
+      - "/data/data/com.termux/files/usr/bin/llvm-ar21"
+      - "/usr/lib/aarch64-linux-android/26/bin/llvm-ar21"
+      - "/usr/lib/aarch64-linux-android/26/sbin/llvm-ar21"
+      - "/usr/lib/aarch64-linux-android/26/llvm-ar21"
+    found: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ar"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/"
+      ENV{PATH}:
+        - "/data/data/com.termux/files/usr/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/26"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+      CMAKE_FIND_ROOT_PATH: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/Compiler/Clang-FindBinUtils.cmake:38 (find_program)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "Generate index for LLVM archive"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-ranlib-21.1"
+      - "llvm-ranlib-21"
+      - "llvm-ranlib21"
+      - "llvm-ranlib"
+    candidate_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/"
+      - "/data/data/com.termux/files/usr/bin/"
+      - "/usr/lib/aarch64-linux-android/26/bin/"
+      - "/usr/lib/aarch64-linux-android/26/sbin/"
+      - "/usr/lib/aarch64-linux-android/26/"
+    searched_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ranlib-21.1"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-ranlib-21.1"
+      - "/data/data/com.termux/files/usr/bin/llvm-ranlib-21.1"
+      - "/usr/lib/aarch64-linux-android/26/bin/llvm-ranlib-21.1"
+      - "/usr/lib/aarch64-linux-android/26/sbin/llvm-ranlib-21.1"
+      - "/usr/lib/aarch64-linux-android/26/llvm-ranlib-21.1"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ranlib-21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-ranlib-21"
+      - "/data/data/com.termux/files/usr/bin/llvm-ranlib-21"
+      - "/usr/lib/aarch64-linux-android/26/bin/llvm-ranlib-21"
+      - "/usr/lib/aarch64-linux-android/26/sbin/llvm-ranlib-21"
+      - "/usr/lib/aarch64-linux-android/26/llvm-ranlib-21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ranlib21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/llvm-ranlib21"
+      - "/data/data/com.termux/files/usr/bin/llvm-ranlib21"
+      - "/usr/lib/aarch64-linux-android/26/bin/llvm-ranlib21"
+      - "/usr/lib/aarch64-linux-android/26/sbin/llvm-ranlib21"
+      - "/usr/lib/aarch64-linux-android/26/llvm-ranlib21"
+    found: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ranlib"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/"
+      ENV{PATH}:
+        - "/data/data/com.termux/files/usr/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/26"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+      CMAKE_FIND_ROOT_PATH: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/Compiler/Clang-FindBinUtils.cmake:50 (find_program)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS"
+    description: "`clang-scan-deps` dependency scanner"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "clang-scan-deps-21.1"
+      - "clang-scan-deps-21"
+      - "clang-scan-deps21"
+      - "clang-scan-deps"
+    candidate_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/"
+      - "/data/data/com.termux/files/usr/bin/"
+      - "/usr/lib/aarch64-linux-android/26/bin/"
+      - "/usr/lib/aarch64-linux-android/26/sbin/"
+      - "/usr/lib/aarch64-linux-android/26/"
+    searched_directories:
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/clang-scan-deps-21.1"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/clang-scan-deps-21.1"
+      - "/data/data/com.termux/files/usr/bin/clang-scan-deps-21.1"
+      - "/usr/lib/aarch64-linux-android/26/bin/clang-scan-deps-21.1"
+      - "/usr/lib/aarch64-linux-android/26/sbin/clang-scan-deps-21.1"
+      - "/usr/lib/aarch64-linux-android/26/clang-scan-deps-21.1"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/clang-scan-deps-21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/clang-scan-deps-21"
+      - "/data/data/com.termux/files/usr/bin/clang-scan-deps-21"
+      - "/usr/lib/aarch64-linux-android/26/bin/clang-scan-deps-21"
+      - "/usr/lib/aarch64-linux-android/26/sbin/clang-scan-deps-21"
+      - "/usr/lib/aarch64-linux-android/26/clang-scan-deps-21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/clang-scan-deps21"
+      - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/clang-scan-deps21"
+      - "/data/data/com.termux/files/usr/bin/clang-scan-deps21"
+      - "/usr/lib/aarch64-linux-android/26/bin/clang-scan-deps21"
+      - "/usr/lib/aarch64-linux-android/26/sbin/clang-scan-deps21"
+      - "/usr/lib/aarch64-linux-android/26/clang-scan-deps21"
+    found: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/clang-scan-deps"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/"
+      ENV{PATH}:
+        - "/data/data/com.termux/files/usr/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/26"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+      CMAKE_FIND_ROOT_PATH: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/data/data/com.termux/files/home/artillery-game/android-build/app/.cxx/Debug/3k391q4w/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-EwKQoC"
+      binary: "/data/data/com.termux/files/home/artillery-game/android-build/app/.cxx/Debug/3k391q4w/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-EwKQoC"
+    cmakeVariables:
+      ANDROID_ABI: "arm64-v8a"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_PIE: "TRUE"
+      ANDROID_PLATFORM: "android-26"
+      ANDROID_STL: "c++_shared"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/clang-scan-deps"
+      CMAKE_CXX_COMPILER_TARGET: "aarch64-none-linux-android26"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_COMPILER_TARGET: "aarch64-none-linux-android26"
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat "
+      CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/data/data/com.termux/files/home/artillery-game/android-build/app/.cxx/Debug/3k391q4w/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-EwKQoC'
+        
+        Run Build Command(s): /data/data/com.termux/files/usr/bin/ninja -v cmTC_04cc8
+        [1/2] /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/clang --target=aarch64-none-linux-android26 --sysroot=/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat   -fPIE   -v -MD -MT CMakeFiles/cmTC_04cc8.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_04cc8.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_04cc8.dir/CMakeCCompilerABI.c.o -c /data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeCCompilerABI.c
+        clang version 21.1.8
+        Target: aarch64-none-linux-android26
+        Thread model: posix
+        InstalledDir: /data/data/com.termux/files/usr/bin
+         (in-process)
+         "/data/data/com.termux/files/usr/bin/clang" -cc1 -triple aarch64-none-linux-android26 -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -enable-tlsdesc -target-cpu generic -target-feature +v8a -target-feature +fp-armv8 -target-feature +neon -target-feature +fix-cortex-a53-835769 -target-abi aapcs -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb -fdebug-compilation-dir=/data/data/com.termux/files/home/artillery-game/android-build/app/.cxx/Debug/3k391q4w/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-EwKQoC -v -ffunction-sections -fdata-sections -fcoverage-compilation-dir=/data/data/com.termux/files/home/artillery-game/android-build/app/.cxx/Debug/3k391q4w/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-EwKQoC -resource-dir /data/data/com.termux/files/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_04cc8.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_04cc8.dir/CMakeCCompilerABI.c.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot -internal-isystem /data/data/com.termux/files/usr/lib/clang/21/include -internal-isystem /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot/usr/local/include -internal-externc-isystem /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot/usr/include/aarch64-linux-android -internal-externc-isystem /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot/include -internal-externc-isystem /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot/usr/include -Wformat -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -target-feature +outline-atomics -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_04cc8.dir/CMakeCCompilerABI.c.o -x c /data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeCCompilerABI.c
+        clang -cc1 version 21.1.8 based upon LLVM 21.1.8 default target aarch64-unknown-linux-android24
+        ignoring nonexistent directory "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot/usr/local/include"
+        ignoring nonexistent directory "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /data/data/com.termux/files/usr/lib/clang/21/include
+         /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot/usr/include/aarch64-linux-android
+         /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot/usr/include
+        End of search list.
+        [2/2] : && /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/clang --target=aarch64-none-linux-android26 --sysroot=/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments   -v CMakeFiles/cmTC_04cc8.dir/CMakeCCompilerABI.c.o -o cmTC_04cc8   && :
+        FAILED: [code=1] cmTC_04cc8 
+        : && /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/clang --target=aarch64-none-linux-android26 --sysroot=/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments   -v CMakeFiles/cmTC_04cc8.dir/CMakeCCompilerABI.c.o -o cmTC_04cc8   && :
+        clang version 21.1.8
+        Target: aarch64-none-linux-android26
+        Thread model: posix
+        InstalledDir: /data/data/com.termux/files/usr/bin
+         "/data/data/com.termux/files/usr/bin/ld.lld" --sysroot=/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot -EL --fix-cortex-a53-843419 -z now -z relro -z max-page-size=16384 --no-rosegment --hash-style=gnu -rpath=/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot/usr/lib --eh-frame-hdr -m aarch64linux -pie -dynamic-linker /system/bin/linker64 -o cmTC_04cc8 /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot/usr/lib/aarch64-linux-android/26/crtbegin_dynamic.o -L/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot/usr/lib/aarch64-linux-android/26 -L/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot/usr/lib/aarch64-linux-android -L/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot/usr/lib -L/system/lib64 --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_04cc8.dir/CMakeCCompilerABI.c.o /data/data/com.termux/files/usr/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl -lc /data/data/com.termux/files/usr/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot/usr/lib/aarch64-linux-android/26/crtend_android.o
+        ld.lld: error: unable to find library -l:libunwind.a
+        ld.lld: error: unable to find library -l:libunwind.a
+        clang: error: linker command failed with exit code 1 (use -v to see invocation)
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/data/data/com.termux/files/usr/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:56 (try_compile)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Check for working C compiler: /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/clang"
+    directories:
+      source: "/data/data/com.termux/files/home/artillery-game/android-build/app/.cxx/Debug/3k391q4w/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-KMSnip"
+      binary: "/data/data/com.termux/files/home/artillery-game/android-build/app/.cxx/Debug/3k391q4w/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-KMSnip"
+    cmakeVariables:
+      ANDROID_ABI: "arm64-v8a"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_PIE: "TRUE"
+      ANDROID_PLATFORM: "android-26"
+      ANDROID_STL: "c++_shared"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/linux-x86_64/bin/clang-scan-deps"
+      CMAKE_CXX_COMPILER_TARGET: "aarch64-none-linux-android26"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_COMPILER_TARGET: "aarch64-none-linux-android26"
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security "
+      CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot"
+    buildResult:
+      variable: "CMAKE_C_COMPILER_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: '/data/data/com.termux/files/home/artillery-game/android-build/app/.cxx/Debug/3k391q4w/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-KMSnip'
+        
+        Run Build Command(s): /data/data/com.termux/files/usr/bin/ninja -v cmTC_1d7d5
+        [1/2] /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/clang --target=aarch64-none-linux-android26 --sysroot=/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_1d7d5.dir/testCCompiler.c.o -MF CMakeFiles/cmTC_1d7d5.dir/testCCompiler.c.o.d -o CMakeFiles/cmTC_1d7d5.dir/testCCompiler.c.o -c /data/data/com.termux/files/home/artillery-game/android-build/app/.cxx/Debug/3k391q4w/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-KMSnip/testCCompiler.c
+        [2/2] : && /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/clang --target=aarch64-none-linux-android26 --sysroot=/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_1d7d5.dir/testCCompiler.c.o -o cmTC_1d7d5  -latomic -lm && :
+        FAILED: [code=1] cmTC_1d7d5 
+        : && /data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt/bin/clang --target=aarch64-none-linux-android26 --sysroot=/data/data/com.termux/files/home/android-sdk/ndk/28.0.13004108/toolchains/llvm/prebuilt//sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_1d7d5.dir/testCCompiler.c.o -o cmTC_1d7d5  -latomic -lm && :
+        ld.lld: error: unable to find library -latomic
+        ld.lld: error: unable to find library -l:libunwind.a
+        ld.lld: error: unable to find library -l:libunwind.a
+        clang: error: linker command failed with exit code 1 (use -v to see invocation)
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+...

@@ -1,0 +1,6 @@
+[submodule "extern/libraries"]
+	path = extern/libraries
+	url = https://github.com/corydouthat/libraries.git
+[submodule "extern/SDL"]
+	path = extern/SDL
+	url = https://github.com/libsdl-org/SDL.git
