@@ -1,34 +1,44 @@
-# Gradle files
-.gradle/
+# --- Build outputs -----------------------------------------------------------
 build/
+build-sdl/
+build-apk/
+android-build/build/
+android-build/app/build/
+android-build/.gradle/
+.gradle/
 
-# Local configuration file (sdk path, etc)
-local.properties
+# Pre-built native libs (regenerated per BUILD_NOTES.md step 2-3)
+android-build/app/libs/arm64-v8a/*.so
 
-# Log/OS Files
-*.log
+# Manual build path artifacts
+android/lib/
 
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
+# PNG test harness output
+output/
+
+# Compiled binaries / intermediates
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.class
+*.dex
+
+# Packaged APKs
 *.apk
-output-metadata.json
+*.apk.idsig
 
-# IntelliJ
-*.iml
+# --- Local / machine-specific ------------------------------------------------
+android-build/local.properties
+
+# --- Editors / OS --------------------------------------------------------------
+.vscode/
 .idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
-
-# Keystore files
-*.jks
-*.keystore
-
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-
-# Android Profiling
-*.hprof
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
